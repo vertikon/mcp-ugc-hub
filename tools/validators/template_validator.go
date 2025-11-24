@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/vertikon/mcp-hulk/internal/mcp/validators"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-ugc-hub/internal/mcp/validators"
+	"github.com/vertikon/mcp-ugc-hub/pkg/logger"
 	"go.uber.org/zap"
 )
 
